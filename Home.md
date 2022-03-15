@@ -2,7 +2,7 @@ Welcome to the CleverNote wiki!
 
 
 
-# CleverNot Design Docs
+# CleverNote Design Docs
 - [MVP List](https://github.com/zackalsiday/CleverNote/wiki/MVP-List)
 - [Schema](https://github.com/zackalsiday/CleverNote/wiki/Schema)
 - [Sample State](https://github.com/zackalsiday/CleverNote/wiki/Sample-State)
