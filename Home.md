@@ -1,10 +1,10 @@
-Welcome to the CleverNot wiki!
+Welcome to the CleverNote wiki!
 
 
 
 # CleverNot Design Docs
-- [MVP List](https://github.com/zackalsiday/CleverNot/wiki/MVP-List)
-- [Schema](https://github.com/zackalsiday/CleverNot/wiki/Schema)
-- [Sample State](https://github.com/zackalsiday/CleverNot/wiki/Sample-State)
-- [Frontend Routes and Components](https://github.com/zackalsiday/CleverNot/wiki/Fronted-Routes-and-Components)
-- [Backend Routes](https://github.com/zackalsiday/CleverNot/wiki/Backend-Routes)
+- [MVP List](https://github.com/zackalsiday/CleverNote/wiki/MVP-List)
+- [Schema](https://github.com/zackalsiday/CleverNote/wiki/Schema)
+- [Sample State](https://github.com/zackalsiday/CleverNote/wiki/Sample-State)
+- [Frontend Routes and Components](https://github.com/zackalsiday/CleverNote/wiki/Fronted-Routes-and-Components)
+- [Backend Routes](https://github.com/zackalsiday/CleverNote/wiki/Backend-Routes)
