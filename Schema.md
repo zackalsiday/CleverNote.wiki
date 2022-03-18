@@ -15,8 +15,8 @@
 - indexed on `username, unique: true`
 - indexed on `email, unique: true` 
 - indexed on `session_token, unique: true`
-- `has many notes`
-- `has many notebooks` 
+- `has_many notes`
+- `has_many notebooks` 
 
 ## `notes` 
 
@@ -31,8 +31,8 @@
 | `updated_at`  | datetime  | not null                 |
 
 - indexed on `title`
-- `belongs to notebook_id`
-- `belongs to author_id`
+- `belongs_to notebook_id`
+- `belongs_to author_id`
 
 ## `notebooks`
 
@@ -45,8 +45,8 @@
 | `updated_at`  | datetime  | not null              |
 
 - indexed on `title`
-- `has many notes`
-- `belongs to author`
+- `has_many notes`
+- `belongs_to author`
 
 ## `tags`
 
@@ -60,5 +60,5 @@
 | `updates_at`  | updatetime | not null              |
 
 - indexed on `name`
-- `belongs to author`
-- `belongs to note`
+- `belongs_to author`
+- `belongs_to note`
