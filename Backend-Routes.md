@@ -12,7 +12,6 @@
 ### `notes`
 - `GET /api/notes` - returns all the notes
 - `GET /api/notes/:id` - returns a selected note
-- `GET /api/notes/:tag_id` returns all the notes with the tag label
 - `POST /api/notes` - creates a note
 - `PATCH /api/notes/:id` - edits/updates a note
 - `DELETE /api/notes/:id` - deletes a note.
@@ -23,7 +22,7 @@
 - `PATCH /api/notebooks/:id` - updates/edits a notebook
 - `DELETE /api/notebooks/:id` - deletes a notebook
 ### `tags` 
-- `GET api/tags` 
-- `POST api/tags`
-- `PATCH api/tags/:id`
-- `DELETE api/tags/:id`
+- `GET api/tags` - returns all the tags
+- `POST api/tags` - creates a new tag
+- `PATCH api/tags/:id` - edits a tag
+- `DELETE api/tags/:id` - deletes a tag
