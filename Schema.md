@@ -38,11 +38,11 @@
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
-| id          | integer   | primary key, not null |
-| title       | string    | not null, indexed     |
-| author_id   | integer   | not null, foreign key |
-| created_at  | datetime  | not null              |
-| updated_at  | datetime  | not null              |
+| `id`          | integer   | primary key, not null |
+| `title`       | string    | not null, indexed     |
+| `author_id`  | integer   | not null, foreign key |
+| `created_at`  | datetime  | not null              |
+| `updated_at`  | datetime  | not null              |
 
 - indexed on `title`
 - `has many notes`
@@ -52,11 +52,11 @@
 
 | column name | data type  | details               |
 |-------------|------------|-----------------------|
-| id          | integer    | primary key, not null |
-| name        | string     | not null , indexed    |
-| author_id   | integer    | not null, foreign key |
-| created_at  | datetime   | not null              |
-| updates_at  | updatetime | not null              |
+| `id`          | integer    | primary key, not null |
+| `name`        | string     | not null , indexed    |
+| `author_id`   | integer    | not null, foreign key |
+| `created_at`  | datetime   | not null              |
+| `updates_at`  | updatetime | not null              |
 
 - indexed on `name`
 - `belongs to author`
@@ -65,11 +65,11 @@
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
-| id          | integer   | primary key, not null |
-| tag_id      | integer   | foreign key, not null |
-| note_id     | integer   | foreign key, not null |
-| created_at  | datetime  | not null              |
-| updated_at  | datetime  | not null              |
+| `id`          | integer   | primary key, not null |
+| `tag_id`      | integer   | foreign key, not null |
+| `note_id`     | integer   | foreign key, not null |
+| `created_at`  | datetime  | not null              |
+| `updated_at`  | datetime  | not null              |
 
 - `belongs to author`
 - `belongs to note`
