@@ -16,11 +16,9 @@
 + `/notebooks/:notebookId` 
    + `noteBookShow`
 + `/notes`
-   + Show all notes
+   + `notesIndex`
    + create/edit/delete
 + `/notes/:note_id`
-   + can edit the note.
+   + `notesItem`
 + `/notebooks/:notebookId/:noteId`
-+ `/notes/:tagId`
-   + show all the notes with similar tag
-+ `/notebooks/:notebookId/notes/:tagId`
+   + `notesItem`
