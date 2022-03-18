@@ -1,6 +1,6 @@
 Welcome to the CleverNote wiki!
 
-
+[CleverNote]()
 
 # CleverNote Design Docs
 - [MVP List](https://github.com/zackalsiday/CleverNote/wiki/MVP-List)
