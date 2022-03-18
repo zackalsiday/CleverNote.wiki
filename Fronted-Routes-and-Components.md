@@ -9,12 +9,12 @@
       + `loginForm/signupForm`
 # Logged in 
 + `/notebooks` 
-   + noteBookForm
+   + `noteBookForm`
      + create/edit/delete
-   + noteBookIndex 
+   + `noteBookIndex` 
      + show all notebooks 
 + `/notebooks/:notebookId` 
-   + noteBookShow
+   + `noteBookShow`
 + `/notes`
    + Show all notes
    + create/edit/delete
